@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="io.github.xesam.android.button2.example.MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:spacing="16dp">
+
+        <!-- 标题 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="IconButton 演示"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- 1. 纯文本按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="1. 纯文本按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:text="纯文本按钮"
+            app:button_corner_radius="8dp" />
+
+        <io.github.xesam.android.button2.Button2
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="4dp"
+            android:text="纯文本按钮2"
+            app:icon_right="@android:drawable/ic_menu_search"
+            app:icon_right_spacing="24dp" />
+
+        <io.github.xesam.android.button2.Button2
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:text="纯文本按钮3"
+            app:button_border_color="@color/black"
+            app:button_border_width="1dp"
+            app:button_corner_radius="8dp" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_text_only"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:text="纯文本按钮4"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF6200EE"
+            app:button_corner_radius="8dp" />
+
+        <!-- 2. 纯图标按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="2. 纯图标按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_icon_only"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            app:button_background_color="#FF4CAF50"
+            app:button_corner_radius="12dp"
+            app:icon_height="24dp"
+            app:icon_left="@android:drawable/ic_menu_search"
+            app:icon_width="24dp" />
+
+        <!-- 3. 左侧图标按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="3. 左侧图标按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_left_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="搜索"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF2196F3"
+            app:button_corner_radius="6dp"
+            app:icon_left="@android:drawable/ic_menu_search"
+            app:icon_text_spacing="8dp" />
+
+        <!-- 4. 右侧图标按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="4. 右侧图标按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_right_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="更多"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FFFF5722"
+            app:button_corner_radius="6dp"
+            app:icon_right="@android:drawable/ic_menu_more"
+            app:icon_text_spacing="8dp" />
+
+        <!-- 5. 上下图标按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="5. 上下图标按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_top_bottom_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="收藏"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF9C27B0"
+            app:button_corner_radius="8dp"
+            app:icon_bottom="@android:drawable/ic_menu_delete"
+            app:icon_text_spacing="6dp"
+            app:icon_top="@android:drawable/ic_menu_myplaces" />
+
+        <!-- 6. 四边图标按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="6. 四边图标按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_all_sides"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:text="全功能"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FFFF9800"
+            app:button_corner_radius="10dp"
+            app:icon_bottom="@android:drawable/ic_menu_delete"
+            app:icon_left="@android:drawable/ic_menu_directions"
+            app:icon_right="@android:drawable/ic_menu_more"
+            app:icon_text_spacing="6dp"
+            app:icon_top="@android:drawable/ic_menu_myplaces" />
+
+        <!-- 7. 水平半圆角按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="7. 水平半圆角按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_horizontal_semicircle"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:text="半圆角按钮"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF6200EE"
+            app:enable_horizontal_semicircle="true"
+            app:icon_left="@android:drawable/ic_menu_call" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_horizontal_semicircle2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:paddingHorizontal="30dp"
+            android:text="大按钮大按钮大按钮\n第二行"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF4CAF50"
+            app:button_border_color="@color/black"
+            app:button_border_width="2dp"
+            app:enable_horizontal_semicircle="true"
+            app:icon_right="@android:drawable/ic_menu_send" />
+
+        <!-- 8. 自定义样式按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="8. 自定义样式按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_custom_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="20dp"
+            android:text="自定义样式"
+            android:textColor="#FF333333"
+            android:textSize="16sp"
+            app:button_background_color="#FFE0E0E0"
+            app:button_border_color="#FFBDBDBD"
+            app:button_border_width="10dp"
+            app:button_corner_radius="20dp"
+            app:icon_height="20dp"
+            app:icon_left="@android:drawable/ic_menu_preferences"
+            app:icon_text_spacing="10dp"
+            app:icon_width="20dp" />
+
+        <!-- 8. 动态控制按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="8. 动态控制按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_dynamic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="点击切换图标"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF3F51B5"
+            app:button_corner_radius="8dp"
+            app:icon_left="@android:drawable/ic_menu_view"
+            app:icon_text_spacing="8dp" />
+
+        <!-- 9. 圆形按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="9. 圆形按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_circle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:padding="18dp"
+            app:button_background_color="#FFE91E63"
+            app:button_corner_radius="30dp"
+            app:icon_height="24dp"
+            app:icon_top="@android:drawable/ic_menu_add"
+            app:icon_width="24dp" />
+
+        <!-- 10. 空文本测试（点击切换文本） -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="10. 空文本测试（点击切换文本）"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_empty_text_test"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="有文本状态"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF795548"
+            app:button_corner_radius="8dp"
+            app:icon_left="@android:drawable/ic_menu_info_details"
+            app:icon_text_spacing="8dp" />
+
+        <!-- 11. 触摸反馈测试按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="11. 触摸反馈测试按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <io.github.xesam.android.button2.Button2
+            android:id="@+id/button_touch_feedback_test"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="触摸反馈测试"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF03DAC5"
+            app:button_border_width="0dp"
+            app:button_corner_radius="8dp"
+            app:icon_left="@android:drawable/ic_menu_preferences"
+            app:icon_text_spacing="8dp"
+            app:pressed_animation_type="alpha" />
+
+        <!-- 12. 阴影效果按钮 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="12. 阴影效果按钮"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 基本阴影效果 -->
+        <io.github.xesam.android.button2.Button2
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="24dp"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="基本阴影效果"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF3F51B5"
+            app:button_corner_radius="8dp"
+            app:enable_shadow="true"
+            app:shadow_elevation="8dp" />
+
+        <!-- 不同阴影高度 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal"
+            android:spacing="16dp">
+
+            <io.github.xesam.android.button2.Button2
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="24dp"
+                android:layout_marginBottom="32dp"
+                android:padding="12dp"
+                android:text="阴影2dp"
+                android:textColor="@android:color/white"
+                app:button_background_color="#FF4CAF50"
+                app:button_corner_radius="8dp"
+                app:enable_shadow="true"
+                app:shadow_elevation="2dp" />
+
+            <io.github.xesam.android.button2.Button2
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="24dp"
+                android:layout_marginBottom="32dp"
+                android:padding="12dp"
+                android:text="阴影4dp"
+                android:textColor="@android:color/white"
+                app:button_background_color="#FF4CAF50"
+                app:button_corner_radius="8dp"
+                app:enable_shadow="true"
+                app:shadow_elevation="4dp" />
+
+            <io.github.xesam.android.button2.Button2
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="24dp"
+                android:layout_marginBottom="32dp"
+                android:padding="12dp"
+                android:text="阴影8dp"
+                android:textColor="@android:color/white"
+                app:button_background_color="#FF4CAF50"
+                app:button_corner_radius="8dp"
+                app:enable_shadow="true"
+                app:shadow_elevation="8dp" />
+        </LinearLayout>
+
+        <!-- 与水平半圆角结合 -->
+        <io.github.xesam.android.button2.Button2
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="12dp"
+            android:layout_marginBottom="16dp"
+            android:paddingHorizontal="12dp"
+            android:text="半圆角阴影按钮"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FFE91E63"
+            app:enable_horizontal_semicircle="true"
+            app:enable_shadow="true"
+            app:icon_left="@android:drawable/ic_menu_call"
+            app:shadow_elevation="6dp" />
+
+        <!-- 带图标和阴影 -->
+        <io.github.xesam.android.button2.Button2
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:text="带图标阴影按钮"
+            android:textColor="@android:color/white"
+            app:button_background_color="#FF9C27B0"
+            app:button_corner_radius="8dp"
+            app:enable_shadow="true"
+            app:icon_left="@android:drawable/ic_menu_search"
+            app:icon_text_spacing="8dp"
+            app:shadow_elevation="6dp" />
+    </LinearLayout>
+</ScrollView>

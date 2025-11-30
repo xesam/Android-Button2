@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AndroidButton2_Base">
+        <!-- 文本相关 -->
+        <attr name="android:text" />
+        <attr name="android:textColor" />
+        <attr name="android:textSize" />
+        
+        <!-- 图标相关 -->
+        <attr name="icon_top" format="reference" />
+        <attr name="icon_bottom" format="reference" />
+        <attr name="icon_left" format="reference" />
+        <attr name="icon_right" format="reference" />
+        
+        <!-- 图标尺寸 -->
+        <attr name="icon_width" format="dimension" />
+        <attr name="icon_height" format="dimension" />
+        
+        <!-- 图标与文本间距 -->
+        <attr name="icon_text_spacing" format="dimension" />
+        <attr name="icon_top_spacing" format="dimension" />
+        <attr name="icon_bottom_spacing" format="dimension" />
+        <attr name="icon_left_spacing" format="dimension" />
+        <attr name="icon_right_spacing" format="dimension" />
+        
+        <!-- 按钮外观 -->
+        <attr name="button_background_color" format="color" />
+        <attr name="button_border_color" format="color" />
+        <attr name="button_border_width" format="dimension" />
+        <attr name="button_corner_radius" format="dimension" />
+        
+        <!-- 图标显示控制 -->
+        <attr name="icon_top_visible" format="boolean" />
+        <attr name="icon_bottom_visible" format="boolean" />
+        <attr name="icon_left_visible" format="boolean" />
+        <attr name="icon_right_visible" format="boolean" />
+        
+        <!-- 按钮状态 -->
+        <attr name="android:enabled" />
+        <attr name="android:clickable" />
+        
+        <!-- 按压反馈 -->
+        <attr name="enable_touch_feedback" format="boolean" />
+        <attr name="pressed_background_color" format="color" />
+        <attr name="pressed_alpha" format="float" />
+        <attr name="pressed_scale" format="float" />
+        <attr name="pressed_duration" format="integer" />
+        <attr name="pressed_animation_type" format="enum">
+            <enum name="none" value="0" />
+            <enum name="color" value="1" />
+            <enum name="alpha" value="2" />
+            <enum name="scale" value="3" />
+            <enum name="all" value="4" />
+        </attr>
+        
+        <!-- 水平半圆角 -->
+        <attr name="enable_horizontal_semicircle" format="boolean" />
+        
+        <!-- 阴影相关 -->
+        <attr name="shadow_color" format="color" />
+        <attr name="shadow_radius" format="dimension" />
+        <attr name="shadow_offset_x" format="dimension" />
+        <attr name="shadow_offset_y" format="dimension" />
+        <attr name="shadow_elevation" format="dimension" />
+        <attr name="enable_shadow" format="boolean" />
+    </declare-styleable>
+</resources>

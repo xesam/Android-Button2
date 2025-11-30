@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/content_container"
+    tools:layout_width="wrap_content"
+    tools:layout_height="wrap_content"
+    tools:gravity="center"
+    tools:orientation="vertical"
+    tools:background="#ffffff"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <!-- 顶部图标 -->
+    <ImageView
+        android:id="@+id/icon_top"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:visibility="gone"
+        tools:src="@android:drawable/ic_menu_myplaces"
+        tools:visibility="visible" />
+
+    <!-- 中间行（左侧图标 + 文本 + 右侧图标） -->
+    <LinearLayout
+        android:id="@+id/middle_row"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- 左侧图标 -->
+        <ImageView
+            android:id="@+id/icon_left"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:visibility="gone"
+            tools:src="@android:drawable/ic_menu_myplaces"
+            tools:visibility="visible" />
+
+        <!-- 文本视图 -->
+        <TextView
+            android:id="@+id/text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <!-- 右侧图标 -->
+        <ImageView
+            android:id="@+id/icon_right"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:visibility="gone"
+            tools:src="@android:drawable/ic_menu_myplaces"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+    <!-- 底部图标 -->
+    <ImageView
+        android:id="@+id/icon_bottom"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:visibility="gone"
+        tools:src="@android:drawable/ic_menu_myplaces"
+        tools:visibility="visible" />
+
+</merge>
